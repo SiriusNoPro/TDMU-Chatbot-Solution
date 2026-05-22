@@ -1,0 +1,57 @@
+{
+  "systemName": "TDMU AI Platform",
+  "supportEmail": "support@tdmu.edu.vn",
+  "maintenanceMode": true,
+  "enableMiniChat": true,
+  "defaultAudience": "public",
+  "integrations": [
+    {
+      "id": "identity",
+      "name": "Identity Service",
+      "source": "api-gateway",
+      "status": "DEGRADED",
+      "lastSync": "Kh\u00F4ng k\u1EBFt n\u1ED1i \u0111\u01B0\u1EE3c"
+    },
+    {
+      "id": "content",
+      "name": "Content Service",
+      "source": "api-gateway",
+      "status": "DEGRADED",
+      "lastSync": "Kh\u00F4ng k\u1EBFt n\u1ED1i \u0111\u01B0\u1EE3c"
+    },
+    {
+      "id": "schedule",
+      "name": "Schedule Service",
+      "source": "api-gateway",
+      "status": "DEGRADED",
+      "lastSync": "Kh\u00F4ng k\u1EBFt n\u1ED1i \u0111\u01B0\u1EE3c"
+    },
+    {
+      "id": "support",
+      "name": "Support Service",
+      "source": "api-gateway",
+      "status": "CONNECTED",
+      "lastSync": "V\u1EEBa xong"
+    },
+    {
+      "id": "map",
+      "name": "Map Service",
+      "source": "api-gateway",
+      "status": "CONNECTED",
+      "lastSync": "V\u1EEBa xong"
+    }
+  ],
+  "general": {
+    "systemName": "TDMU AI Chatbot",
+    "shortDescription": "Tr\u1EE3 l\u00FD s\u1ED1 h\u1ED7 tr\u1EE3 sinh vi\u00EAn, gi\u1EA3ng vi\u00EAn v\u00E0 c\u00F4ng t\u00E1c qu\u1EA3n tr\u1ECB t\u1EA1i TDMU.",
+    "defaultLanguage": "vi",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "maintenanceMode": false
+  },
+  "security": {
+    "requireMfa": true,
+    "sessionTimeoutMinutes": 120,
+    "maxFailedAttempts": 5,
+    "allowSso": true
+  }
+}

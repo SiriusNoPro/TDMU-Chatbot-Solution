@@ -1,0 +1,2 @@
+cd D:\Coder\NCKH\tdmu-chatbot-solution
+powershell -ExecutionPolicy Bypass -File .\tools\start-local.ps1

@@ -1,0 +1,150 @@
+/* Reset cơ bản */
+.mission-vision *, .mission-vision *::before, .mission-vision *::after {
+  box-sizing: border-box;
+}
+
+/* KHỐI NGOÀI CÙNG */
+.mission-vision {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  width: 100%;
+  background-color: #F3F4F6;
+  padding-top: 56px;
+  padding-bottom: 64px;
+  display: flex;
+  justify-content: center;
+}
+
+.mission-vision__container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* HEADER Ở GIỮA */
+.mission-vision__header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 40px auto; /* Căn giữa và khoảng cách dưới */
+}
+
+.mission-vision__title {
+  color: #0B4A97;
+  font-size: 32px;
+  font-weight: 800;
+  margin: 0 0 16px 0;
+}
+
+.mission-vision__description {
+  color: #6B7280;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* LƯỚI 3 CARD NẰM NGANG */
+.mission-vision__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+/* THIẾT KẾ CARD */
+.mission-card {
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  min-height: 180px;
+  padding: 26px 22px;
+  border: 1px solid rgba(0, 0, 0, 0.02);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mission-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+/* Icon trong Card */
+.mission-card__icon {
+  color: #0B4A97;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mission-card__icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* Text trong Card */
+.mission-card__title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #202124;
+  margin: 14px 0 12px 0;
+  letter-spacing: -0.3px;
+}
+
+.mission-card__text {
+  font-size: 14.5px;
+  color: #6B7280;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+@media screen and (max-width: 992px) {
+  .mission-vision__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .mission-vision {
+    padding-top: 48px;
+    padding-bottom: 56px;
+  }
+  
+  .mission-vision__grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .mission-vision__title {
+    font-size: 28px;
+  }
+
+  .mission-vision__description {
+    font-size: 15px;
+  }
+  
+  .mission-card {
+    min-height: auto;
+    padding: 24px 20px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .mission-vision__container {
+    padding: 0 20px;
+  }
+
+  .mission-vision__header {
+    margin-bottom: 32px;
+  }
+
+  .mission-vision__title {
+    font-size: 26px;
+  }
+  
+  .mission-card__title {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,357 @@
+/* Reset cơ bản */
+.freshman-info *, .freshman-info *::before, .freshman-info *::after {
+  box-sizing: border-box;
+}
+
+/* SECTION NGOÀI CÙNG */
+.freshman-info {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  width: 100%;
+  background-color: #F3F4F6;
+  padding-top: 56px;
+  padding-bottom: 64px;
+  display: block;
+}
+
+.freshman-info__container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* HEADER Ở GIỮA */
+.freshman-info__header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.freshman-info__title {
+  color: #0B4A97;
+  font-size: 34px;
+  font-weight: 800;
+  margin: 0;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.freshman-info__subtitle {
+  color: #6B7280;
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 12px auto 0 auto;
+  max-width: 720px;
+}
+
+/* GRID LAYOUT 2 CỘT */
+.freshman-info__grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.6fr;
+  gap: 22px;
+  align-items: stretch;
+}
+
+/* =========================================
+   CỘT TRÁI: CARD CHECKLIST
+========================================= */
+.freshman-checklist {
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  padding: 22px 20px 20px 20px;
+  min-height: 310px;
+  border: 1px solid #E9ECEF;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.02);
+  display: flex;
+  flex-direction: column;
+}
+
+.freshman-checklist__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.freshman-checklist__title {
+  color: #202124;
+  font-size: 25px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+.freshman-checklist__badge {
+  background-color: #E8F0FF;
+  color: #0B4A97;
+  font-size: 11.5px;
+  font-weight: 700;
+  border-radius: 100px;
+  padding: 5px 12px;
+  letter-spacing: 0.2px;
+  margin-top: 4px;
+}
+
+.freshman-checklist__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+}
+
+.freshman-checklist__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14.5px;
+  color: #4B5563;
+}
+
+.freshman-checklist__icon {
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.freshman-checklist__item--done .freshman-checklist__icon {
+  color: #22C55E;
+}
+
+.freshman-checklist__item--done svg {
+  /* Vì dùng SVG hình đặc thay check circle mặc định do không có link, dùng SVG check đơn giản bên trên, xoay nhẹ nếu cần hoặc bỏ qua */
+  width: 22px;
+  height: 22px;
+}
+
+.freshman-checklist__item--pending .freshman-checklist__icon {
+  color: #9CA3AF;
+}
+
+.freshman-checklist__item--pending svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Nút Cột Trái */
+.freshman-checklist__button {
+  width: 100%;
+  height: 46px;
+  background-color: #FFFFFF;
+  border: 1.5px solid #0B4A97;
+  color: #0B4A97;
+  border-radius: 100px;
+  font-size: 14.5px;
+  font-weight: 600;
+  margin-top: 24px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-family: inherit;
+}
+
+.freshman-checklist__button:hover {
+  background-color: #F8FBFF;
+}
+
+
+/* =========================================
+   CỘT PHẢI: CARD LỊCH TRÌNH
+========================================= */
+.freshman-schedule {
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  padding: 24px 24px 22px 24px;
+  min-height: 310px;
+  border: 1px solid #E9ECEF;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.02);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.freshman-schedule__title {
+  color: #202124;
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0 0 20px 0;
+  letter-spacing: -0.5px;
+}
+
+/* Container cho khối con */
+.freshman-schedule__timeline {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+/* Khối Timeline */
+.freshman-schedule__event {
+  background-color: #F6F7F9;
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+/* Khối 1 - Bên phải */
+.freshman-schedule__event--right {
+  width: 320px;
+  margin-left: auto;
+}
+
+/* Khối 2 - Bên trái */
+.freshman-schedule__event--left {
+  width: 340px;
+  margin-top: 24px;
+}
+
+.freshman-schedule__event-icon {
+  width: 36px;
+  height: 36px;
+  background-color: #0B4A97;
+  border-radius: 50%;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.freshman-schedule__event-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.freshman-schedule__event-content {
+  flex: 1;
+}
+
+.freshman-schedule__event-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.freshman-schedule__event-date {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #202124;
+}
+
+.freshman-schedule__event-tag {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.3px;
+}
+
+.tag--primary {
+  background-color: #DCEBFF;
+  color: #0B4A97;
+}
+
+.tag--secondary {
+  background-color: #E5E7EB;
+  color: #4B5563;
+}
+
+.freshman-schedule__event-text {
+  font-size: 13.5px;
+  color: #6B7280;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Icon trang trí (mô phỏng timeline point) */
+.freshman-schedule__marker {
+  position: absolute;
+  right: 60px;
+  bottom: 20px;
+  width: 28px;
+  height: 28px;
+  background-color: #FFFFFF;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #D1D5DB;
+  border: 1px solid #F3F4F6;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.freshman-schedule__marker svg {
+  width: 14px;
+  height: 14px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+@media screen and (max-width: 992px) {
+  .freshman-info__grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .freshman-info {
+    padding-top: 48px;
+    padding-bottom: 56px;
+  }
+
+  .freshman-info__title {
+    font-size: 30px;
+  }
+  
+  .freshman-info__subtitle {
+    font-size: 14.5px;
+  }
+
+  .freshman-schedule__event {
+    width: 100% !important; /* Bắt các khối full chiều ngang */
+    margin-left: 0 !important;
+  }
+
+  .freshman-schedule__marker {
+    display: none; /* Ẩn marker trên mobile để đỡ rối */
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .freshman-info__container {
+    padding: 0 20px;
+  }
+
+  .freshman-checklist {
+    padding: 20px 16px;
+  }
+
+  .freshman-checklist__title {
+    font-size: 22px;
+  }
+
+  .freshman-schedule {
+    padding: 20px 16px;
+  }
+  
+  .freshman-schedule__title {
+    font-size: 22px;
+  }
+
+  .freshman-schedule__event-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}

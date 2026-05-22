@@ -1,0 +1,205 @@
+/* FreshmanCornerSection.css */
+
+.freshman-corner {
+  width: 100%;
+  background-color: #F3F4F6;
+  padding-top: 48px;
+  padding-bottom: 56px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.freshman-corner__container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding-left: 28px;
+  padding-right: 28px;
+  box-sizing: border-box;
+}
+
+/* Header */
+.freshman-corner__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.freshman-corner__intro {
+  display: flex;
+  flex-direction: column;
+}
+
+.freshman-corner__title {
+  color: #0B4A97;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.freshman-corner__subtitle {
+  color: #6B7280;
+  font-size: 15px;
+  margin: 0;
+  margin-top: 8px;
+  line-height: 1.6;
+}
+
+.freshman-corner__header-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #0B4A97;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.freshman-corner__header-link:hover {
+  opacity: 0.7;
+}
+
+/* Grid */
+.freshman-corner__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Card Base */
+.freshman-card {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  padding: 20px 20px 18px 20px;
+  min-height: 160px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.freshman-card__title {
+  color: #202124;
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.3;
+}
+
+/* Card 1 - Checklist */
+.freshman-card__divider {
+  width: 100%;
+  height: 1px;
+  background-color: #E5E7EB;
+  margin-top: 10px;
+  margin-bottom: 12px;
+}
+
+.freshman-card__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.freshman-card__list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  color: #6B7280;
+  line-height: 1.8;
+}
+
+.freshman-card__icon {
+  color: #D1D5DB;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 4px; /* Align icon with first line of text */
+}
+
+/* Card 2 & 3 - Content */
+.freshman-card__text {
+  color: #6B7280;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+  margin-top: 12px;
+  flex-grow: 1; /* Pushes bottom content down */
+}
+
+.freshman-card__link {
+  color: #0B4A97;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  margin-top: 14px;
+  display: inline-block;
+  transition: opacity 0.2s ease;
+}
+
+.freshman-card__link:hover {
+  text-decoration: underline;
+}
+
+.freshman-card__badge-wrapper {
+  margin-top: 14px;
+}
+
+.freshman-card__badge {
+  display: inline-block;
+  background-color: #FDE2E2;
+  color: #D66B6B;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+  line-height: 1.4;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .freshman-corner__header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .freshman-corner__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .freshman-corner__grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .freshman-corner {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+  
+  .freshman-corner__container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .freshman-corner__title {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .freshman-card {
+    padding: 16px 16px 14px 16px;
+  }
+  
+  .freshman-corner__title {
+    font-size: 24px;
+  }
+}

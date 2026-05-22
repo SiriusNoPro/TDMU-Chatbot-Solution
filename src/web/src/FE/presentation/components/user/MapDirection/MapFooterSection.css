@@ -1,0 +1,97 @@
+/* MapFooterSection.css */
+
+:root {
+  --mf-bg: #F3F4F6;
+  --mf-primary: #0B4A97;
+  --mf-text-gray: #8A8F98;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+.map-footer {
+  width: 100%;
+  background-color: var(--mf-bg);
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+
+.map-footer__container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 28px;
+  width: 100%;
+}
+
+.map-footer__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+}
+
+.map-footer__brand {
+  display: flex;
+  flex-direction: column;
+}
+
+.map-footer__title {
+  color: var(--mf-primary);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.map-footer__copyright {
+  color: var(--mf-text-gray);
+  font-size: 12px;
+  font-weight: 400;
+  margin-top: 6px;
+}
+
+.map-footer__nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.map-footer__link {
+  color: var(--mf-text-gray);
+  font-size: 12px;
+  font-weight: 400;
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+.map-footer__link:hover {
+  color: var(--mf-primary);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .map-footer__row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .map-footer__container {
+    padding: 0 20px;
+  }
+
+  .map-footer__nav {
+    gap: 16px;
+  }
+}

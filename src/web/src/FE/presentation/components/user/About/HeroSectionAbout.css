@@ -1,0 +1,344 @@
+.hero-about *,
+.hero-about *::before,
+.hero-about *::after {
+  box-sizing: border-box;
+}
+
+.hero-about {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  width: 100%;
+  background:
+    radial-gradient(circle at top right, rgba(96, 165, 250, 0.18), transparent 30%),
+    linear-gradient(180deg, #f7fbff 0%, #ffffff 58%);
+  padding: 112px 0 72px;
+}
+
+.hero-about__container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.hero-about__panel {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(191, 219, 254, 0.72);
+  border-radius: 34px;
+  padding: 34px;
+  box-shadow: 0 22px 56px rgba(15, 23, 42, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+.hero-about__grid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 56px;
+}
+
+.hero-about__content {
+  flex: 1;
+  max-width: 640px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.hero-about__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #e8f0ff;
+  color: #0b4a97;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 999px;
+  margin-bottom: 22px;
+}
+
+.badge-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.hero-about__heading {
+  font-size: 52px;
+  font-weight: 800;
+  color: #0b4a97;
+  line-height: 1.12;
+  margin: 0 0 18px;
+  letter-spacing: -0.6px;
+}
+
+.hero-about__description {
+  font-size: 16px;
+  color: #5f6368;
+  line-height: 1.78;
+  margin: 0 0 20px;
+  max-width: 95%;
+}
+
+.hero-about__feature-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.hero-about__feature-pills span {
+  background: #f3f8ff;
+  color: #285ea8;
+  border: 1px solid #dbeafe;
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.hero-about__stats {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 26px;
+}
+
+.hero-about__stat-card {
+  background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+  border: 1px solid #dbeafe;
+  border-radius: 18px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hero-about__stat-card strong {
+  color: #0b4a97;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.hero-about__stat-card span {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.hero-about__buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.hero-about .btn-primary,
+.hero-about .btn-secondary {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  border-radius: 12px;
+  padding: 14px 22px;
+  font-size: 15px;
+  font-weight: 700;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.hero-about .btn-primary {
+  background-color: #0b4a97;
+  color: #ffffff;
+  box-shadow: 0 16px 24px rgba(11, 74, 151, 0.2);
+}
+
+.hero-about .btn-primary:hover {
+  background-color: #083f86;
+  transform: translateY(-2px);
+}
+
+.hero-about .btn-secondary {
+  background-color: #e8eef8;
+  color: #334155;
+}
+
+.hero-about .btn-secondary:hover {
+  background-color: #dbe6f5;
+  transform: translateY(-2px);
+}
+
+.hero-about__right {
+  display: flex;
+  justify-content: flex-end;
+  flex-shrink: 0;
+}
+
+.hero-about__image-wrapper {
+  position: relative;
+  width: 470px;
+  min-width: 380px;
+  aspect-ratio: 1 / 0.92;
+  border-radius: 26px;
+  box-shadow: 0 28px 54px rgba(15, 23, 42, 0.14);
+}
+
+.hero-about__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 26px;
+  display: block;
+}
+
+.hero-about__floating-card {
+  position: absolute;
+  left: -18px;
+  bottom: 22px;
+  max-width: 280px;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: 18px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 16px 34px rgba(15, 23, 42, 0.16);
+}
+
+.hero-about__floating-icon {
+  width: 42px;
+  height: 42px;
+  background-color: #ebf3ff;
+  color: #0b4a97;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hero-about__floating-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.hero-about__floating-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hero-about__floating-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.hero-about__floating-desc {
+  font-size: 12.5px;
+  color: #626b75;
+  line-height: 1.5;
+}
+
+.hero-about__mini-note {
+  position: absolute;
+  top: 18px;
+  right: -16px;
+  width: 220px;
+  background: rgba(11, 74, 151, 0.92);
+  color: #ffffff;
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 18px 34px rgba(11, 74, 151, 0.28);
+}
+
+.hero-about__mini-note-label {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.hero-about__mini-note strong {
+  display: block;
+  font-size: 15px;
+  line-height: 1.45;
+  margin-bottom: 8px;
+}
+
+.hero-about__mini-note p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+@media screen and (max-width: 1080px) {
+  .hero-about__panel {
+    padding: 28px;
+  }
+
+  .hero-about__grid {
+    flex-direction: column;
+    gap: 34px;
+  }
+
+  .hero-about__content {
+    max-width: 100%;
+  }
+
+  .hero-about__right {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-about__image-wrapper {
+    width: min(520px, 100%);
+    min-width: 0;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .hero-about {
+    padding: 100px 0 52px;
+  }
+
+  .hero-about__container {
+    padding: 0 16px;
+  }
+
+  .hero-about__panel {
+    padding: 20px;
+    border-radius: 24px;
+  }
+
+  .hero-about__heading {
+    font-size: 38px;
+  }
+
+  .hero-about__stats {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-about__buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-about .btn-primary,
+  .hero-about .btn-secondary {
+    width: 100%;
+  }
+
+  .hero-about__floating-card {
+    left: 14px;
+    right: 14px;
+    bottom: 14px;
+    max-width: none;
+  }
+
+  .hero-about__mini-note {
+    position: static;
+    width: auto;
+    margin-top: 14px;
+  }
+}

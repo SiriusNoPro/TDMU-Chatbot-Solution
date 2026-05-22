@@ -1,0 +1,5 @@
+[
+  { "userId": "sv001", "role": "student", "displayName": "Student 001" },
+  { "userId": "gv001", "role": "lecturer", "displayName": "Lecturer 001" },
+  { "userId": "guest001", "role": "guest", "displayName": "Guest 001" }
+]

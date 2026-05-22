@@ -1,0 +1,63 @@
+/* Lớp bọc màu trắng bên ngoài có đổ bóng */
+.ai-search-wrapper {
+  background-color: #ffffff;
+  padding: 8px; /* Tạo viền trắng xung quanh thanh xám */
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06); /* Đổ bóng mờ rộng giống ảnh */
+  width: 100%;
+  max-width: 650px; /* Độ rộng tối đa, có thể chỉnh tùy layout */
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* Lớp xám nhạt chứa input và nút */
+.ai-search-inner {
+  display: flex;
+  align-items: center;
+  background-color: #eef2f6; /* Màu xám rất nhạt */
+  border-radius: 8px;
+  padding: 4px 4px 4px 16px; /* Padding không đều để chừa chỗ cho nút bên phải */
+}
+
+/* Icon kính lúp */
+.ai-search-icon {
+  width: 16px;
+  height: 16px;
+  color: #8c98a4; /* Màu xám của icon */
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+/* Ô nhập liệu */
+.ai-search-input {
+  flex-grow: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 14px;
+  color: #1f2937;
+  font-family: inherit;
+}
+
+.ai-search-input::placeholder {
+  color: #8c98a4; /* Màu chữ placeholder trùng với ảnh */
+}
+
+/* Nút Tìm kiếm */
+.ai-search-button {
+  background-color: #0b4a97; /* Xanh đậm TDMU */
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.ai-search-button:hover {
+  background-color: #083f86; /* Xanh đậm hơn khi hover */
+}

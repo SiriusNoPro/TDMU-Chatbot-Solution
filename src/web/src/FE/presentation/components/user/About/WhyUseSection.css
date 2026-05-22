@@ -1,0 +1,129 @@
+/* Reset cơ bản */
+.why-use *, .why-use *::before, .why-use *::after {
+  box-sizing: border-box;
+}
+
+/* KHỐI NGOÀI CÙNG */
+.why-use {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  width: 100%;
+  background-color: white;
+  padding-top: 48px;
+  padding-bottom: 56px;
+  display: block;
+}
+
+.why-use__container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* HEADER */
+.why-use__title {
+  color: #0B4A97;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 0 24px 0;
+  text-align: left;
+  letter-spacing: -0.3px;
+}
+
+/* GRID 3 CARD */
+.why-use__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* CARD STYLE */
+.why-use__card {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  min-height: 100px;
+  padding: 20px 20px 20px 24px; /* Trái rộng hơn để nhường chỗ cho vạch */
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: 1px solid rgba(0, 0, 0, 0.02);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.why-use__card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+}
+
+/* Vạch dọc bên trái (Dùng pseudo-element) */
+.why-use__card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 15%; /* Cách đều trên dưới để có chiều cao ~70% */
+  bottom: 15%;
+  width: 3px;
+  background-color: #0B4A97;
+  border-top-right-radius: 3px;
+  border-bottom-right-radius: 3px;
+}
+
+/* Text nội dung */
+.why-use__card-title {
+  font-size: 21px;
+  font-weight: 700;
+  color: #202124;
+  margin: 0 0 10px 0;
+  line-height: 1.35;
+  letter-spacing: -0.2px;
+}
+
+.why-use__card-text {
+  font-size: 14.5px;
+  color: #6B7280;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+@media screen and (max-width: 992px) {
+  .why-use__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .why-use {
+    padding-top: 40px;
+    padding-bottom: 48px;
+  }
+
+  .why-use__container {
+    padding: 0 20px;
+  }
+
+  .why-use__title {
+    font-size: 26px;
+    margin-bottom: 20px;
+  }
+
+  .why-use__grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .why-use__card {
+    min-height: auto;
+    padding: 18px 18px 18px 20px;
+  }
+
+  .why-use__card-title {
+    font-size: 19px;
+    margin-bottom: 8px;
+  }
+}

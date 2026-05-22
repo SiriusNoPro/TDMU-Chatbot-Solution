@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+bin/
+obj/
+dist/
+build/
+out/
+publish/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+
+# Logs and temporary files
+*.log
+.run/
+.tmp*/
+tools/run-logs/
+
+# IDE and OS files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.swp
+Thumbs.db
+Desktop.ini
+
+# Database backup artifacts
+*.bak

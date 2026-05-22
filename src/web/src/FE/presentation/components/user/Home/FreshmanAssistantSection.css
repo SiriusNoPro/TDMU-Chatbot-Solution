@@ -1,0 +1,423 @@
+/* Reset cơ bản */
+.freshman-assistant *, .freshman-assistant *::before, .freshman-assistant *::after {
+  box-sizing: border-box;
+}
+
+/* KHỐI NGOÀI CÙNG */
+.freshman-assistant {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: transparent;
+  padding-top: 48px;
+  padding-bottom: 64px;
+}
+
+.freshman-assistant__container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* 
+   LAYOUT: Đã đổi sang Flexbox để căn giữa hoàn hảo 2 khối trên màn hình,
+   tăng khoảng cách (gap) để 2 phần không bị sát nhau.
+*/
+.freshman-assistant__grid {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 80px; /* Tăng khoảng cách giữa 2 phần lên rất nhiều cho thoáng */
+}
+
+/* =========================================
+   CỘT TRÁI: CARD TÂN SINH VIÊN
+========================================= */
+.freshman-assistant__left {
+  width: 100%;
+  max-width: 420px; /* Tăng chiều rộng cột trái để cân bằng với khung chat */
+  display: flex;
+  flex-direction: column;
+}
+
+.freshman-assistant__title {
+  color: #1F1F1F;
+  font-size: 26px;
+  font-weight: 800;
+  margin: 0 0 28px 0;
+}
+
+.freshman-assistant__list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* Tăng khoảng cách giữa các card */
+}
+
+.freshman-card {
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  padding: 22px 24px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  cursor: pointer;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+  transition: all 0.2s ease;
+}
+
+.freshman-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+/* Trạng thái card Active */
+.freshman-card--active {
+  border-color: rgba(11, 74, 151, 0.2);
+  background-color: #F8FBFF;
+}
+
+/* Vòng tròn check */
+.freshman-card__check {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1.5px solid #D1D5DB;
+  flex-shrink: 0;
+  margin-top: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.freshman-card--active .freshman-card__check {
+  background-color: #0B4A97;
+  border-color: #0B4A97;
+  color: #FFFFFF;
+}
+
+.freshman-card__check svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* Nội dung Text Card */
+.freshman-card__heading {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1F1F1F;
+  margin: 0 0 8px 0;
+}
+
+.freshman-card__text {
+  font-size: 14px;
+  color: #6B7280;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* =========================================
+   CỘT PHẢI: KHUNG CHAT ASSISTANT
+========================================= */
+.assistant-chat__wrapper {
+  width: 100%;
+  max-width: 580px;
+  display: flex;
+  justify-content: center;
+}
+
+.assistant-chat {
+  width: 100%;
+  background-color: #FFFFFF;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Chat Header */
+.assistant-chat__header {
+  background-color: #0B4A97;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.assistant-chat__identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.assistant-chat__avatar {
+  width: 38px;
+  height: 38px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+}
+
+.assistant-chat__avatar svg {
+  width: 22px;
+  height: 22px;
+}
+
+.assistant-chat__meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.assistant-chat__name {
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.assistant-chat__status {
+  color: #22C55E;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #22C55E;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.assistant-chat__settings {
+  background: transparent;
+  border: none;
+  color: #FFFFFF;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.assistant-chat__settings:hover {
+  opacity: 1;
+}
+
+.assistant-chat__settings svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Chat Body */
+.assistant-chat__body {
+  background-color: #FAFAFA;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-height: 320px;
+}
+
+/* Chat Message Row */
+.assistant-chat__message-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  width: 100%;
+}
+
+.assistant-chat__message-row--user {
+  flex-direction: row-reverse;
+}
+
+/* Message Avatars */
+.assistant-chat__msg-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  flex-shrink: 0;
+}
+
+.assistant-bg { background-color: #0B4A97; }
+.user-bg { background-color: #9CA3AF; }
+
+.assistant-chat__msg-avatar svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Chat Bubbles */
+.assistant-chat__bubble {
+  max-width: 75%;
+  padding: 14px 18px;
+  font-size: 15px;
+  line-height: 1.5;
+  border-radius: 20px;
+}
+
+.assistant-chat__bubble--assistant {
+  background-color: #F1F3F5;
+  color: #202124;
+  border-bottom-left-radius: 4px;
+}
+
+.assistant-chat__bubble--user {
+  background-color: #0B4A97;
+  color: #FFFFFF;
+  border-bottom-right-radius: 4px;
+}
+
+/* Action Button inside Assistant Bubble */
+.assistant-chat__bubble-action {
+  display: inline-block;
+  margin-top: 14px;
+  background-color: #FFFFFF;
+  color: #0B4A97;
+  border: 1px solid rgba(11, 74, 151, 0.1);
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-family: inherit;
+}
+
+.assistant-chat__bubble-action:hover {
+  background-color: #F8FBFF;
+}
+
+/* Chat Footer (Input Area) */
+.assistant-chat__footer {
+  background-color: #FFFFFF;
+  border-top: 1px solid #F1F3F5;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.assistant-chat__input {
+  flex: 1;
+  background-color: #F3F4F6;
+  border: none;
+  outline: none;
+  border-radius: 100px;
+  height: 48px;
+  padding: 0 20px;
+  font-size: 15px;
+  color: #202124;
+  font-family: inherit;
+}
+
+.assistant-chat__input::placeholder {
+  color: #9CA3AF;
+}
+
+.assistant-chat__send {
+  width: 44px;
+  height: 44px;
+  background-color: #0B4A97;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.2s;
+}
+
+.assistant-chat__send:hover {
+  background-color: #083F86;
+}
+
+.assistant-chat__send svg {
+  width: 20px;
+  height: 20px;
+  margin-left: 2px; 
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+@media screen and (max-width: 992px) {
+  .freshman-assistant__grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 56px;
+  }
+  
+  .freshman-assistant__left,
+  .assistant-chat__wrapper {
+    max-width: 100%;
+  }
+
+  .freshman-assistant__title {
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .freshman-assistant {
+    padding-top: 32px;
+    padding-bottom: 48px;
+  }
+  
+  .freshman-assistant__container {
+    padding: 0 20px;
+  }
+
+  .freshman-assistant__title {
+    font-size: 24px;
+  }
+  
+  .assistant-chat__bubble {
+    max-width: 85%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .freshman-assistant__title {
+    font-size: 22px;
+  }
+
+  .assistant-chat__body {
+    padding: 16px 12px;
+  }
+
+  .assistant-chat__bubble {
+    max-width: 90%;
+    font-size: 14px;
+    padding: 12px 16px;
+  }
+
+  .assistant-chat__input {
+    font-size: 14px;
+    height: 44px;
+  }
+  
+  .assistant-chat__send {
+    width: 40px;
+    height: 40px;
+  }
+}

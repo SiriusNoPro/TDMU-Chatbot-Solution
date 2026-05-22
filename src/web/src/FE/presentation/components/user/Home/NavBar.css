@@ -1,0 +1,198 @@
+/* Navbar.css */
+
+.navbar *,
+.navbar *::before,
+.navbar *::after {
+  box-sizing: border-box;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 60px;
+  background-color: #0b4a97; /* Màu xanh chuẩn theo ảnh */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  z-index: 1000;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.navbar__container {
+  width: 100%;
+  height: 100%;
+  /* Padding 2 bên bám sát viền màn hình nhưng vẫn có khoảng thở */
+  padding: 0 32px; 
+  display: flex;
+  align-items: center;
+}
+
+/* =========================================
+   LOGO
+   ========================================= */
+.navbar__logo {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.navbar__logo-link {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* =========================================
+   MENU NAV (Bên Trái - Kế Logo)
+   ========================================= */
+.navbar__menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0 0 0 48px; /* Khoảng cách từ Logo đến Menu */
+  padding: 0;
+  gap: 32px; /* Khoảng cách giữa các mục menu */
+}
+
+.navbar__item {
+  margin: 0;
+  padding: 0;
+}
+
+.navbar__link {
+  position: relative;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.75); /* Màu trắng mờ khi chưa active */
+  font-size: 14px;
+  /* ÉP BUỘC GIỮ FONT-WEIGHT 500 ĐỂ KHÔNG BỊ NHÚC NHÍCH KHI CLICK */
+  font-weight: 500 !important; 
+  line-height: 1;
+  padding: 8px 0; 
+  transition: color 0.2s ease;
+  white-space: nowrap;
+  display: block;
+}
+
+.navbar__link:hover {
+  color: #ffffff;
+}
+
+/* TRẠNG THÁI ACTIVE */
+.navbar__link.active {
+  color: #ffffff;
+  /* Tạo cảm giác chữ sáng và đậm hơn mà không làm thay đổi chiều rộng thực tế của chữ */
+  text-shadow: 0.3px 0 0 #ffffff; 
+}
+
+/* Đường gạch chân nằm lơ lửng, không chiếm diện tích */
+.navbar__link.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0px; /* Cách chữ một đoạn nhỏ */
+  width: 100%;
+  height: 2px;
+  background-color: #ffffff;
+  border-radius: 999px;
+  pointer-events: none;
+}
+
+/* =========================================
+   ACTIONS (Bên Phải Cùng)
+   ========================================= */
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  /* Đẩy nguyên cụm action bám sát mép phải màn hình */
+  margin-left: auto; 
+  flex-shrink: 0;
+}
+
+/* Nút Đăng Nhập */
+.btn-login {
+  background-color: rgba(255, 255, 255, 0.15); /* Màu nền trong suốt nhẹ giống ảnh */
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-family: inherit;
+}
+
+.btn-login:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+.navbar--auth .navbar__actions > a {
+  display: none;
+}
+
+.navbar__user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar__user-name {
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Nút Trợ Lý (Icon tròn) */
+.btn-assistant {
+  width: 36px;
+  height: 36px;
+  background-color: #ffffff;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.btn-assistant:hover {
+  transform: scale(1.05);
+}
+
+.icon-assistant {
+  width: 20px;
+  height: 20px;
+  color: #0b4a97; /* Icon màu xanh tiệp với nền navbar */
+}
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+@media screen and (max-width: 992px) {
+  .navbar__menu {
+    display: none; /* Ẩn menu đi trên màn hình nhỏ */
+  }
+  .navbar__container {
+    padding: 0 24px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .navbar__container {
+    padding: 0 16px;
+  }
+  .navbar__logo-link {
+    font-size: 16px;
+  }
+}

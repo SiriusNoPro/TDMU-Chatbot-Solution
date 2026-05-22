@@ -1,0 +1,177 @@
+/* RoomLookupFooterSection.css */
+
+/* Reset cơ bản */
+.room-lookup-footer * {
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Footer Container Ngoài */
+.room-lookup-footer {
+  width: 100%;
+  background-color: #F4F5F7; /* Xám rất nhạt */
+  padding-top: 48px;
+  padding-bottom: 24px;
+}
+
+/* Container Giới Hạn Nội Dung */
+.room-lookup-footer__container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding-left: 28px;
+  padding-right: 28px;
+}
+
+/* --- Hàng Trên (Brand + Links) --- */
+.room-lookup-footer__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+/* Cột Trái: Brand */
+.room-lookup-footer__brand {
+  flex-shrink: 0;
+}
+
+.room-lookup-footer__title {
+  color: #0B4A97;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 14px;
+}
+
+.room-lookup-footer__description {
+  color: #5F6368;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Cột Phải: Các cột Links */
+.room-lookup-footer__links {
+  display: flex;
+  gap: 80px;
+}
+
+.room-lookup-footer__column {
+  display: flex;
+  flex-direction: column;
+}
+
+.room-lookup-footer__column-title {
+  color: #0B4A97;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.room-lookup-footer__nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.room-lookup-footer__link {
+  color: #5F6368;
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.room-lookup-footer__link:hover {
+  color: #0B4A97;
+}
+
+/* --- Đường Line Phân Cách --- */
+.room-lookup-footer__divider {
+  width: 100%;
+  height: 1px;
+  background-color: #E5E7EB;
+  margin-top: 40px;
+  margin-bottom: 24px;
+}
+
+/* --- Hàng Dưới (Copyright) --- */
+.room-lookup-footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.room-lookup-footer__copyright {
+  color: #8A8F98;
+  font-size: 13px;
+}
+
+.room-lookup-footer__icons {
+  display: flex;
+  gap: 12px;
+  color: #B0B4BC;
+}
+
+.room-lookup-footer__icon {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.room-lookup-footer__icon:hover {
+  color: #0B4A97;
+}
+
+/* --- Responsive --- */
+
+@media screen and (max-width: 992px) {
+  .room-lookup-footer__top {
+    flex-direction: column;
+    gap: 48px;
+  }
+  
+  .room-lookup-footer__links {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 60px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .room-lookup-footer__links {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+  
+  .room-lookup-footer__column {
+    min-width: 140px;
+  }
+  
+  .room-lookup-footer__bottom {
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .room-lookup-footer__container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  
+  .room-lookup-footer__links {
+    flex-direction: column;
+    gap: 32px;
+  }
+  
+  .room-lookup-footer__title {
+    font-size: 22px;
+  }
+}

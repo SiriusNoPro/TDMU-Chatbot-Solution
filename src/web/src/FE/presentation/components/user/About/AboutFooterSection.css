@@ -1,0 +1,151 @@
+/* AboutFooterSection.css */
+
+.about-footer {
+  width: 100%;
+  background-color: #F3F4F6;
+  padding-top: 64px;
+  padding-bottom: 24px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.about-footer__container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding-left: 28px;
+  padding-right: 28px;
+  box-sizing: border-box;
+}
+
+/* Quote Section */
+.about-footer__quote {
+  text-align: center;
+  margin-bottom: 58px;
+}
+
+.about-footer__quote-title {
+  color: #0B4A97;
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.4;
+  margin: 0 auto;
+  max-width: 820px;
+}
+
+.about-footer__quote-text {
+  color: #6B7280;
+  font-size: 15px;
+  line-height: 1.85;
+  margin: 18px auto 0 auto;
+  max-width: 760px;
+}
+
+/* Divider */
+.about-footer__divider {
+  width: 100%;
+  height: 1px;
+  background-color: #E5E7EB;
+  margin-bottom: 20px;
+}
+
+/* Bottom Section */
+.about-footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+/* Brand area */
+.about-footer__brand {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.about-footer__brand-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.about-footer__brand-icon {
+  color: #0B4A97;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-footer__brand-name {
+  color: #0B4A97;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.about-footer__copyright {
+  color: #6B7280;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Policy Link */
+.about-footer__policy {
+  color: #6B7280;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  margin-bottom: 2px; /* Slight alignment tweak to match text baselines */
+}
+
+.about-footer__policy:hover {
+  color: #0B4A97;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-footer {
+    padding-top: 48px;
+  }
+
+  .about-footer__quote {
+    margin-bottom: 40px;
+  }
+
+  .about-footer__quote-title {
+    font-size: 26px;
+  }
+
+  .about-footer__quote-text {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+
+  .about-footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-footer {
+    padding-top: 40px;
+  }
+  
+  .about-footer__container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .about-footer__quote-title {
+    font-size: 22px;
+  }
+
+  .about-footer__brand-name {
+    font-size: 18px;
+  }
+  
+  .about-footer__copyright {
+    font-size: 12px;
+  }
+}

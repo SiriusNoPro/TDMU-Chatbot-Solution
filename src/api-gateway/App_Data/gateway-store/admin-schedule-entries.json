@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "classSectionId": 9,
+    "roomIdFromMap": 1102,
+    "studyDate": null,
+    "dayOfWeek": 1,
+    "startTime": "07:00:00",
+    "endTime": "11:30:00",
+    "startDate": "2026-03-04",
+    "endDate": "2026-06-05",
+    "note": "Gi\u1EA3ng vi\u00EAn: Nguy\u1EC5n V\u0103n A\nH\u1ECDc l\u00FD thuy\u1EBFt \u002B th\u1EF1c h\u00E0nh.\nSinh vi\u00EAn mang laptop khi \u0111i h\u1ECDc.",
+    "sectionCode": "D21CNTT06",
+    "classCode": null,
+    "courseId": 3,
+    "courseCode": "CNTT003",
+    "courseName": "C\u01A1 s\u1EDF d\u1EEF li\u1EC7u",
+    "semesterId": 1,
+    "semesterCode": "HK2-2026",
+    "semesterName": "HK2-2026",
+    "lecturerIdFromAuth": null
+  }
+]

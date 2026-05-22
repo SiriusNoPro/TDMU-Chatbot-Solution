@@ -1,0 +1,443 @@
+/* SupportPage.css */
+
+.support-page-wrapper {
+  /* Di chuyển toàn bộ biến màu vào nội bộ component này */
+  --sp-bg: #F4F6F8;
+  --sp-white: #FFFFFF;
+  --sp-primary: #0b4ea2;
+  --sp-text-main: #1f2a37;
+  --sp-text-sub: #6b7280;
+  --sp-border: #e5e7eb;
+  --sp-input-bg: #F1F5F9;
+  --sp-danger: #d94b4b;
+  --sp-panel-gray: #eef2f6;
+
+  width: 100%;
+  padding: 40px 20px;
+  background-color: var(--sp-bg); /* Nền xám chỉ áp dụng cho riêng trang này */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Reset CSS nội bộ, không ảnh hưởng ra ngoài */
+.support-page-wrapper * {
+  box-sizing: border-box;
+}
+
+.support-page-wrapper h2, 
+.support-page-wrapper h3, 
+.support-page-wrapper h4, 
+.support-page-wrapper p, 
+.support-page-wrapper ul {
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================================
+   LAYOUT CHÍNH (GRID 2 CỘT)
+   ========================================= */
+.support-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 340px; 
+  gap: 32px;
+  align-items: start;
+}
+
+.support-col-left {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.support-col-right {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* =========================================
+   GLOBAL CARD STYLES
+   ========================================= */
+.sp-card {
+  background: var(--sp-white);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+.sp-card__header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.sp-card__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--sp-primary);
+}
+
+.sp-mb-12 { margin-bottom: 16px; }
+.sp-mt-16 { margin-top: 20px; }
+
+/* =========================================
+   FORM TẠO YÊU CẦU
+   ========================================= */
+.sp-form__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.sp-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sp-input-group label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--sp-text-sub);
+  letter-spacing: 0.5px;
+}
+
+.sp-input-group input, 
+.sp-input-group select, 
+.sp-input-group textarea {
+  width: 100%;
+  background: var(--sp-input-bg);
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: var(--sp-text-main);
+  outline: none;
+  font-family: inherit;
+}
+
+.sp-input-group input:focus, 
+.sp-input-group select:focus, 
+.sp-input-group textarea:focus {
+  border-color: #cbd5e1;
+  background: var(--sp-white);
+}
+
+.sp-upload-zone {
+  margin-top: 24px;
+  border: 1.5px dashed #cbd5e1;
+  border-radius: 12px;
+  padding: 32px 20px;
+  text-align: center;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.sp-upload-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--sp-text-main);
+  margin-top: 4px;
+}
+
+.sp-upload-desc {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.sp-btn-submit {
+  width: 100%;
+  margin-top: 24px;
+  background: var(--sp-primary);
+  color: var(--sp-white);
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+/* =========================================
+   THEO DÕI YÊU CẦU
+   ========================================= */
+.sp-tracker__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.sp-search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--sp-white);
+  border: 1px solid var(--sp-border);
+  border-radius: 20px;
+  padding: 8px 16px;
+  width: 240px;
+}
+
+.sp-search-box input {
+  border: none;
+  outline: none;
+  font-size: 13px;
+  width: 100%;
+  background: transparent;
+}
+
+.sp-ticket {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--sp-border);
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+}
+
+.sp-ticket__id {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--sp-primary);
+  letter-spacing: 0.5px;
+}
+
+.sp-ticket__name {
+  font-size: 15px;
+  color: var(--sp-text-main);
+  margin-top: 4px;
+}
+
+.sp-badge {
+  background: #e0e7ff;
+  color: #3730a3;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 12px;
+}
+
+/* Timeline */
+.sp-timeline {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  padding: 0 10px;
+}
+
+.sp-timeline__line {
+  position: absolute;
+  top: 14px;
+  left: 20px;
+  right: 20px;
+  height: 2px;
+  background: var(--sp-border);
+  z-index: 1;
+}
+
+.sp-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  z-index: 2;
+  background: var(--sp-white);
+  width: 60px;
+}
+
+.sp-step__dot {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sp-step.active-done .sp-step__dot { background: var(--sp-primary); }
+.sp-step.active .sp-step__dot { background: var(--sp-primary); }
+.sp-step.pending .sp-step__dot { background: #e2e8f0; color: #94a3b8; }
+
+.sp-step__label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--sp-text-sub);
+}
+.sp-step.active-done .sp-step__label,
+.sp-step.active .sp-step__label { color: var(--sp-primary); }
+
+/* =========================================
+   TRUY CẬP NHANH (CỘT PHẢI)
+   ========================================= */
+.sp-qa-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sp-qa-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--sp-white);
+  padding: 16px;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.sp-qa-item:hover {
+  border-color: #cbd5e1;
+}
+
+.sp-qa-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #eaf2ff;
+  color: var(--sp-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sp-qa-icon--danger {
+  background: #fdecec;
+  color: var(--sp-danger);
+}
+
+.sp-qa-content h4 {
+  font-size: 14px;
+  color: var(--sp-text-main);
+  margin-bottom: 2px;
+}
+
+.sp-qa-content p {
+  font-size: 11px;
+  color: var(--sp-text-sub);
+}
+
+.sp-qa-arrow {
+  margin-left: auto;
+  color: #a0aec0;
+}
+
+/* =========================================
+   THÔNG TIN XỬ LÝ (CỘT PHẢI)
+   ========================================= */
+.sp-info-panel {
+  background: var(--sp-panel-gray);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.sp-info-title {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--sp-primary);
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.sp-info-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--sp-text-main);
+  margin-bottom: 8px;
+}
+
+.sp-info-row strong { color: var(--sp-primary); }
+
+.sp-divider {
+  height: 1px;
+  background: #d1d5db;
+  margin: 20px 0;
+}
+
+.sp-faq-list {
+  list-style: none;
+  font-size: 12px;
+  color: var(--sp-text-main);
+}
+
+.sp-faq-list li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.sp-faq-link {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--sp-primary);
+  text-decoration: none;
+  margin-top: 8px;
+}
+
+.sp-img-box {
+  background: var(--sp-white);
+  border-radius: 12px;
+  padding: 12px;
+  margin-top: 24px;
+  text-align: center;
+}
+
+.sp-img-box img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.sp-img-box p {
+  font-size: 10px;
+  font-style: italic;
+  color: var(--sp-text-sub);
+  line-height: 1.4;
+}
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+@media (max-width: 992px) {
+  .support-container {
+    grid-template-columns: 1fr;
+  }
+  .sp-tracker__header {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sp-form__grid {
+    grid-template-columns: 1fr;
+  }
+  .sp-timeline__line {
+    display: none;
+  }
+  .sp-timeline {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  .sp-step {
+    flex-direction: row;
+    width: auto;
+  }
+}

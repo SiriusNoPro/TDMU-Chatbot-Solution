@@ -1,0 +1,193 @@
+/* Reset cơ bản */
+.core-capabilities *, .core-capabilities *::before, .core-capabilities *::after {
+  box-sizing: border-box;
+}
+
+/* SECTION NGOÀI CÙNG */
+.core-capabilities {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  width: 100%;
+  background-color: #F3F4F6;
+  padding-top: 52px;
+  padding-bottom: 64px;
+  display: block;
+}
+
+.core-capabilities__container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* HEADING KHỐI GIỮA */
+.core-capabilities__header {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.core-capabilities__title {
+  color: #0B4A97;
+  font-size: 34px;
+  font-weight: 800;
+  margin: 0;
+  line-height: 1.2;
+  letter-spacing: -0.3px;
+}
+
+.core-capabilities__underline {
+  width: 50px;
+  height: 3px;
+  background-color: #0B4A97;
+  border-radius: 10px;
+  margin: 10px auto 0 auto;
+}
+
+/* KHỐI BẢNG TRẮNG CHÍNH */
+.core-capabilities__board {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.04);
+  border: 1px solid #E9ECEF;
+}
+
+/* GRID CHO BẢNG */
+.core-capabilities__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  /* Cách làm viền trong bảng: 
+     Dùng đường border cho mỗi ô rồi xoá ở các ô ngoài cùng */
+}
+
+/* TỪNG Ô TÍNH NĂNG */
+.capability-item {
+  background-color: #FFFFFF;
+  padding: 22px 20px 24px 20px;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-right: 1px solid #E5E7EB;
+  border-bottom: 1px solid #E5E7EB;
+  transition: background-color 0.2s ease;
+}
+
+.capability-item:hover {
+  background-color: #F9FAFB;
+}
+
+/* Xoá viền phải của cột cuối và viền dưới của hàng cuối trên desktop (4 cột) */
+.capability-item:nth-child(4n) {
+  border-right: none;
+}
+
+.capability-item:nth-child(n+5) {
+  border-bottom: none;
+}
+
+/* CHI TIẾT NỘI DUNG Ô */
+.capability-item__icon {
+  color: #0B4A97;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.capability-item__icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.capability-item__title {
+  font-size: 15.5px;
+  font-weight: 700;
+  color: #202124;
+  margin: 0 0 8px 0;
+  line-height: 1.4;
+  letter-spacing: -0.2px;
+}
+
+.capability-item__text {
+  font-size: 13.5px;
+  color: #6B7280;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 1100px) {
+  .core-capabilities__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Khôi phục lại border ban đầu trước khi chia cho 2 cột */
+  .capability-item {
+    border-right: 1px solid #E5E7EB;
+    border-bottom: 1px solid #E5E7EB;
+  }
+  
+  /* Cột chẵn là cột ngoài cùng bên phải của layout 2 cột */
+  .capability-item:nth-child(2n) {
+    border-right: none;
+  }
+
+  /* Các ô ở vị trí cũ giờ cần border dưới lại */
+  .capability-item:nth-child(n+5) {
+    border-bottom: 1px solid #E5E7EB;
+  }
+
+  /* Hai ô cuối cùng của layout 2 cột thì không có viền dưới */
+  .capability-item:nth-child(n+7) {
+    border-bottom: none;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .core-capabilities {
+    padding-top: 40px;
+    padding-bottom: 48px;
+  }
+
+  .core-capabilities__container {
+    padding: 0 20px;
+  }
+
+  .core-capabilities__title {
+    font-size: 28px;
+  }
+
+  .core-capabilities__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .capability-item {
+    border-right: none; /* Layout 1 cột không cần viền phải */
+    border-bottom: 1px solid #E5E7EB;
+    padding: 20px 20px 22px 20px;
+    min-height: auto;
+  }
+  
+  /* Xóa rule của layout cũ */
+  .capability-item:nth-child(2n) {
+    border-right: none;
+  }
+  .capability-item:nth-child(n+5) {
+    border-bottom: 1px solid #E5E7EB;
+  }
+  .capability-item:nth-child(n+7) {
+    border-bottom: 1px solid #E5E7EB;
+  }
+
+  /* Chỉ ô cuối cùng không có viền dưới */
+  .capability-item:last-child {
+    border-bottom: none;
+  }
+}
